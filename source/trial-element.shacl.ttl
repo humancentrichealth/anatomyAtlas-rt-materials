@@ -1,0 +1,9 @@
+# Copyright (c) 2026 Timothy Charles Holborn
+# CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix atlas: <https://schema.qualiadb.org/medical-atlas#> .
+atlas:OpticalShape a sh:NodeShape ; sh:targetNode <urn:qualia:anatomy:medical-atlas:runtime:adult-reference:multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2:r4> ;
+sh:property [ sh:path atlas:hasOpticalStation ; sh:minCount 8 ; sh:maxCount 8 ; sh:nodeKind sh:IRI ] ;
+sh:property [ sh:path atlas:hasCavity ; sh:minCount 2 ; sh:maxCount 2 ; sh:nodeKind sh:IRI ] ;
+sh:property [ sh:path atlas:hasExactMorphologySection ; sh:minCount 3 ; sh:maxCount 3 ; sh:nodeKind sh:IRI ] ;
+sh:property [ sh:path atlas:hasNativeMaterialRange ; sh:minCount 73 ; sh:maxCount 73 ; sh:nodeKind sh:IRI ] .

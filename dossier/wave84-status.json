@@ -1,0 +1,9 @@
+{
+  "job": "RT-MATERIALS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2:r4",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Eight native optical teaching stations: compact and porous trabecular bone, myocardium, hepatic and renal parenchyma, biliary serosa and mucosa, three-layer artery, occupied myelinated nerve fascicles and five skin strata.",
+  "openScope": "Geometry represents local teaching coupons. Native MAT4 stores surface data and native previews use an analytic diffuse and rim approximation. All eight stations have source-wavelength comparisons tied to actual native material ranges, alongside a separate illustrative 633 nm bench. Composite specimens, cross-species cases, absorption or scattering brackets, and unresolved sublayers are flagged by case. Experimental apparatus-level transfer, individual donor matching and clinical validation remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave80\\rt-materials-multitissue-pbr-r4"
+}

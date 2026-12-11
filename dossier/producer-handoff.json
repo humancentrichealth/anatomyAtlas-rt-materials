@@ -1,0 +1,715 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "RT-MATERIALS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2:r4",
+  "producer": "w80-p7-rt-materials-multitissue-pbr",
+  "memberKey": "outputs/multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2.10d",
+  "primarySha256": "0b16e60ac4315e104bb616fd2ff9ff47280ab368e891d389dcea92a16aca396a",
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2.hmc",
+    "sha256": "7f1ebe920c48a23015b5f93540baa5c85c2449cc159ce8e5adc3477be3302666",
+    "bytes": 16438174
+  },
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/strict/multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2.hmc",
+    "sha256": "7f1ebe920c48a23015b5f93540baa5c85c2449cc159ce8e5adc3477be3302666",
+    "bytes": 16438174
+  },
+  "reopenMatch": true,
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2:r4#optical-biliary-serosal-calibration-lumen": {
+      "member": "outputs/sections/axial-olive-biliary-cropped-lumen.json",
+      "sourceSha256": "b882d38697c966b023f5617a7d776de4c4f0a897fa2c003a3fea74feb8b1f342",
+      "fieldSha256": "5fe627a97a5724efeffdb9f3a8f7502044f278cd51fcd6e27af94be6222d5d1b",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 5233,
+      "excludedBoundaryTriangles": 17,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/cut-proof.json",
+        "sha256": "ebd731d3dd5eccb25d8210794a56f9ace5982bd1d7abad1152acb6198fa705e5",
+        "bytes": 48774
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/geometry-review.json",
+          "sha256": "c799349dd3ffbb79988b212b1ab39ebac585fe8aa266ed59f1733051432fce9a",
+          "bytes": 13177
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/cut-proof.json",
+          "sha256": "ebd731d3dd5eccb25d8210794a56f9ace5982bd1d7abad1152acb6198fa705e5",
+          "bytes": 48774
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/material-physical-readback.json",
+          "sha256": "432e272097c826e6808ea91dc9871c0a364e4fec519c8e589f14807fd6318703",
+          "bytes": 173757
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/experimental-calibration.json",
+          "sha256": "b8aaf5d69cf827727b50a556b03781b278313a8bac6c1ba4815a51c956ca8edb",
+          "bytes": 96152
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-shapemap-controls.json",
+          "sha256": "961ca8124c253c3d5c1e5351dbdb534f75d41f223eccba307bfba118cd60bf38",
+          "bytes": 3921
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/semantic-readback.json",
+          "sha256": "0fccc116d7739a6aa047d89df9a42d90d3c0006471ce4003db2bfda82087811d",
+          "bytes": 17500
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-model-validation.json",
+          "sha256": "17e8b4519afad82dbfc8566a8436951ea8f4b6f187be2a40c770807b871942bb",
+          "bytes": 8789
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-output-verification.log",
+          "sha256": "2710c6a927e099eb29f197024922944dabcf2da7acac9da206292d19af785299",
+          "bytes": 7313
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-strict.log",
+          "sha256": "83aaf107a049b035b5187aac73ebf1ffb1f408adb0901fcc3fe6b6f8885fafb5",
+          "bytes": 511
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/preview/review-receipt.json",
+          "sha256": "5c45e3f44d43edace1ba4f406386a752b926714d154833c2092c51b48d693729",
+          "bytes": 3900
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2:r4#optical-arterial-endothelial-calibration-lumen": {
+      "member": "outputs/sections/axial-elastic-arterial-endothelial-lumen.json",
+      "sourceSha256": "04a74f96954b6711cad0820cfc206e70ed8a94bb1dee8b70d0f8a8e03f0f0e87",
+      "fieldSha256": "ea918046e514de013f00d0291316fdca3e32dc58417788d74c533a796fd7024a",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 4588,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/cut-proof.json",
+        "sha256": "ebd731d3dd5eccb25d8210794a56f9ace5982bd1d7abad1152acb6198fa705e5",
+        "bytes": 48774
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/geometry-review.json",
+          "sha256": "c799349dd3ffbb79988b212b1ab39ebac585fe8aa266ed59f1733051432fce9a",
+          "bytes": 13177
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/cut-proof.json",
+          "sha256": "ebd731d3dd5eccb25d8210794a56f9ace5982bd1d7abad1152acb6198fa705e5",
+          "bytes": 48774
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/material-physical-readback.json",
+          "sha256": "432e272097c826e6808ea91dc9871c0a364e4fec519c8e589f14807fd6318703",
+          "bytes": 173757
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/experimental-calibration.json",
+          "sha256": "b8aaf5d69cf827727b50a556b03781b278313a8bac6c1ba4815a51c956ca8edb",
+          "bytes": 96152
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-shapemap-controls.json",
+          "sha256": "961ca8124c253c3d5c1e5351dbdb534f75d41f223eccba307bfba118cd60bf38",
+          "bytes": 3921
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/semantic-readback.json",
+          "sha256": "0fccc116d7739a6aa047d89df9a42d90d3c0006471ce4003db2bfda82087811d",
+          "bytes": 17500
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-model-validation.json",
+          "sha256": "17e8b4519afad82dbfc8566a8436951ea8f4b6f187be2a40c770807b871942bb",
+          "bytes": 8789
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-output-verification.log",
+          "sha256": "2710c6a927e099eb29f197024922944dabcf2da7acac9da206292d19af785299",
+          "bytes": 7313
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-strict.log",
+          "sha256": "83aaf107a049b035b5187aac73ebf1ffb1f408adb0901fcc3fe6b6f8885fafb5",
+          "bytes": 511
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/preview/review-receipt.json",
+          "sha256": "5c45e3f44d43edace1ba4f406386a752b926714d154833c2092c51b48d693729",
+          "bytes": 3900
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "coronal-eight-tissue-optical-calibration-array": {
+      "planeABCD": [
+        0,
+        0,
+        1,
+        -0.00013
+      ],
+      "member": "outputs/diagnostics/coronal-eight-tissue-optical-calibration-array.json",
+      "reason": "Exact whole-material control. Positive spaces remain neutral; qualified optical lumens use registered local sources."
+    },
+    "axial-biliary-arterial-subsurface-depth": {
+      "planeABCD": [
+        0,
+        1,
+        0,
+        0.01985
+      ],
+      "member": "outputs/diagnostics/axial-biliary-arterial-subsurface-depth.json",
+      "reason": "Exact whole-material control. Positive spaces remain neutral; qualified optical lumens use registered local sources."
+    },
+    "sagittal-layered-tissue-reflectance": {
+      "planeABCD": [
+        1,
+        0,
+        0,
+        -0.05715
+      ],
+      "member": "outputs/diagnostics/sagittal-layered-tissue-reflectance.json",
+      "reason": "Exact whole-material control. Positive spaces remain neutral; qualified optical lumens use registered local sources."
+    }
+  },
+  "reviewedScope": [
+    "Eight native optical teaching stations: compact and porous trabecular bone, myocardium, hepatic and renal parenchyma, biliary serosa and mucosa, three-layer artery, occupied myelinated nerve fascicles and five skin strata."
+  ],
+  "openScope": [
+    "Geometry represents local teaching coupons. Native MAT4 stores surface data and native previews use an analytic diffuse and rim approximation. All eight stations have source-wavelength comparisons tied to actual native material ranges, alongside a separate illustrative 633 nm bench. Composite specimens, cross-species cases, absorption or scattering brackets, and unresolved sublayers are flagged by case. Experimental apparatus-level transfer, individual donor matching and clinical validation remain open."
+  ],
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2.10d",
+      "sha256": "0b16e60ac4315e104bb616fd2ff9ff47280ab368e891d389dcea92a16aca396a",
+      "bytes": 877056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2.sdfb",
+      "sha256": "c0e58f114fd19c3da993030879d32c2c7341cc83811daf27ced22ab1a6f3030d",
+      "bytes": 392896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2.hmc",
+      "sha256": "7f1ebe920c48a23015b5f93540baa5c85c2449cc159ce8e5adc3477be3302666",
+      "bytes": 16438174
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/element.q42",
+      "sha256": "4b11f938c8746b72f73fd2f0e83ad1b9748209635e3e299fc5519554d706b3af",
+      "bytes": 97512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2.q42",
+      "sha256": "4b11f938c8746b72f73fd2f0e83ad1b9748209635e3e299fc5519554d706b3af",
+      "bytes": 97512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/preview/front-view-assumed.png",
+      "sha256": "e0730b16fb3ba9bb5e7fca6cc4e9da1ed44af8f67c97b5183ef6fd0236e81109",
+      "bytes": 299586
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/preview/side-view-assumed.png",
+      "sha256": "ff555e549c2d5cabd3c9fbd32c5b5297b63a2d380b07b401dc593c82c8cb957c",
+      "bytes": 161139
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/preview/three-quarter-view-assumed.png",
+      "sha256": "06b3edaf267e1781b72c5a8fc22c4c9e7b8a2b7a3eb5f3cde2f065a195ee4618",
+      "bytes": 381259
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/strict/multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2.hmc",
+      "sha256": "7f1ebe920c48a23015b5f93540baa5c85c2449cc159ce8e5adc3477be3302666",
+      "bytes": 16438174
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/geometry-review.json",
+      "sha256": "c799349dd3ffbb79988b212b1ab39ebac585fe8aa266ed59f1733051432fce9a",
+      "bytes": 13177
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/cut-proof.json",
+      "sha256": "ebd731d3dd5eccb25d8210794a56f9ace5982bd1d7abad1152acb6198fa705e5",
+      "bytes": 48774
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/material-physical-readback.json",
+      "sha256": "432e272097c826e6808ea91dc9871c0a364e4fec519c8e589f14807fd6318703",
+      "bytes": 173757
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/experimental-calibration.json",
+      "sha256": "b8aaf5d69cf827727b50a556b03781b278313a8bac6c1ba4815a51c956ca8edb",
+      "bytes": 96152
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-shapemap-controls.json",
+      "sha256": "961ca8124c253c3d5c1e5351dbdb534f75d41f223eccba307bfba118cd60bf38",
+      "bytes": 3921
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/semantic-readback.json",
+      "sha256": "0fccc116d7739a6aa047d89df9a42d90d3c0006471ce4003db2bfda82087811d",
+      "bytes": 17500
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-model-validation.json",
+      "sha256": "17e8b4519afad82dbfc8566a8436951ea8f4b6f187be2a40c770807b871942bb",
+      "bytes": 8789
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-output-verification.log",
+      "sha256": "2710c6a927e099eb29f197024922944dabcf2da7acac9da206292d19af785299",
+      "bytes": 7313
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/native-strict.log",
+      "sha256": "83aaf107a049b035b5187aac73ebf1ffb1f408adb0901fcc3fe6b6f8885fafb5",
+      "bytes": 511
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/preview/review-receipt.json",
+      "sha256": "5c45e3f44d43edace1ba4f406386a752b926714d154833c2092c51b48d693729",
+      "bytes": 3900
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/selection.json",
+      "sha256": "96552444afc9105d1d36573ec93e88b003847fb4118ec14de389079b53076a33",
+      "bytes": 7417
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/source.vibe",
+      "sha256": "2318f0dbb31cbd3ffbf48d1944babf38b8be471303c62aa747bfe3aeefff5131",
+      "bytes": 6689
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/element.q42",
+      "sha256": "4b11f938c8746b72f73fd2f0e83ad1b9748209635e3e299fc5519554d706b3af",
+      "bytes": 97512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/multitissue-calibrated-optical-pbr-material-reference-cortical-trabecular-bone-myocardium-parenchyma-biliary-serosa-arterial-myelin-and-epidermis-skl2.q42",
+      "sha256": "4b11f938c8746b72f73fd2f0e83ad1b9748209635e3e299fc5519554d706b3af",
+      "bytes": 97512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/arterial.vibe",
+      "sha256": "43b088d0dd824c3ef3d4421987f9a839ab53a2eefb287a5c26647b6e8cb65734",
+      "bytes": 683202
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/author.py",
+      "sha256": "6a363f4d0a84f1ea41662ce900af89fc9508870e8048c26b7185f312e7439251",
+      "bytes": 13873
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/biliary.vibe",
+      "sha256": "e9567803dde27caca2c323e147bbd44738879d82751a257e69d81ada55e60a09",
+      "bytes": 683100
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/calibrate.py",
+      "sha256": "a40b43bcc35e6966c1a538442d8a43ffa90a3e17fdbd06e31ab91e235512dc73",
+      "bytes": 16920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/checks.py",
+      "sha256": "24651bba8ad15d91a001dcb17f658ac13d709fbfe6f6e9cce72b6ffa9ecb492f",
+      "bytes": 9875
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/native_shapes.py",
+      "sha256": "48f75e746574123f53a2d813bb026fda56281afaa82bb1215146d4941b74033b",
+      "bytes": 3462
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/native_stage.py",
+      "sha256": "b018b1d5e843a58680518906a48192e546777eb02c48695d1eef682adb2ce6e4",
+      "bytes": 3841
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/optical-controls.vibe",
+      "sha256": "5e9f7c8f84a4e1dac773d8c2d7dbb1d71f0e1157eaf00cb0d0863dce7b197716",
+      "bytes": 8621
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/proof.py",
+      "sha256": "e34fc4e57610deb08206bbef7d985e9db1dfd3c34e97c52c37a7bb78b88fe49c",
+      "bytes": 4969
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/refreeze_calibration.py",
+      "sha256": "cd16ccd4ad9c7a2249b7da1429447db4be66563851b4c4e4b56e32b209beda88",
+      "bytes": 1244
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/release.py",
+      "sha256": "cc189262e175be43ac24973b00e195e5eeb317efe388dfb52fe685e4620b2ac0",
+      "bytes": 14671
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/screen.py",
+      "sha256": "3f9414bd5016a3217f732f032d223b4dedc8574202d790dfcc63120b6c91327c",
+      "bytes": 722
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/screen_native_surface.mjs",
+      "sha256": "a5902637bdb5427108aea9b127c8eeebb504d889a4f5a0b46c5bc77bba6c88b2",
+      "bytes": 2621
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/semantics.py",
+      "sha256": "6d837a24d0422d202be58e006b9ca5cb0e53c3671130fc6e1ec551c7c14503cf",
+      "bytes": 11992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/transport.py",
+      "sha256": "52a0b4cf07c70ed5f5a7a027419e6c5f0c2c07fd389eb828636dda8c96cd37cb",
+      "bytes": 3167
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/authoring/whole.vibe",
+      "sha256": "94c89f5d625d2f515c3c9d8d2deca5c015225d0fef5b4e47f37ce5eb535b161f",
+      "bytes": 732930
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/diagnostics/axial-biliary-arterial-subsurface-depth.json",
+      "sha256": "b561803455adb7cd632e94bb67025a1a246949e656f21fa83e6016eb123c0d16",
+      "bytes": 1074
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/diagnostics/coronal-eight-tissue-optical-calibration-array.json",
+      "sha256": "4a1a34e978705e19be6809b7b206e1c80498d0a8eb34bd0d06b4a14b56d35da2",
+      "bytes": 1443
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/diagnostics/sagittal-layered-tissue-reflectance.json",
+      "sha256": "5429972efdd9a74595e8d385935eed77181494d9fc8e4c2f7c9ec89fe38725de",
+      "bytes": 1074
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/evidence/crossing-screen.json",
+      "sha256": "a97c662854d971f3f130f5af864b48b26174dd6df96fc3f0025681fb0af86c9f",
+      "bytes": 659
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/arterial-pbr.json",
+      "sha256": "870ddcdb65c7087543924ffa48c8e25b523492760c6315b42bb416c0c660e3ba",
+      "bytes": 737
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/arterial-pbr.png",
+      "sha256": "4746824a69af8bfd9f807c32f047117a39c4a6815d76a95abc4d24d307806cd6",
+      "bytes": 11102
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/arterial-sss.json",
+      "sha256": "094912e4820e9bf1299473ddd3d62999f5c4cd1cd4d54205855ce9a12fec65ad",
+      "bytes": 778
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/arterial-sss.png",
+      "sha256": "679336a7c81985ecc0b3ad1506d1478bdfa0c18e00bed06c0376cb35a789df8a",
+      "bytes": 9085
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/biliary-pbr.json",
+      "sha256": "9335101938157e45a5466909b636842ac91eb69f6c9ac663bb00868fe98ef59e",
+      "bytes": 743
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/biliary-pbr.png",
+      "sha256": "17fc953ce7ba9977b37fd8570742834a3a87b47aabd5bf1df6687a4cf9f0e387",
+      "bytes": 10840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/biliary-sss.json",
+      "sha256": "2897afd8acbf7fd221a9d8df7bc7f62eb82d49a2e2f72c589bd3e073598958cb",
+      "bytes": 784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/biliary-sss.png",
+      "sha256": "fe9feb41ae0c2fed7715f1fcceca56425ab6d35a17a78aa160d3efa8de154265",
+      "bytes": 9332
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/cortical-pbr.json",
+      "sha256": "98577903fd0817dced221bd202b436805e81997e4509403227fde774ccfa575a",
+      "bytes": 741
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/cortical-pbr.png",
+      "sha256": "7e458c860608a469b18bd245c0a9b82459febce707afa9ee7d81377a1b772caf",
+      "bytes": 9948
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/cortical-sss.json",
+      "sha256": "8cb5eba6576f209bf1df169b226215a47ec952c4440c87638f00845f0c6ee85c",
+      "bytes": 782
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/cortical-sss.png",
+      "sha256": "d283c66f3826188f886ca27123d1f7a08cd7e02aa6204dcfeeddbe1b6833e7e6",
+      "bytes": 8314
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/myocardium-pbr.json",
+      "sha256": "9ee84f8f8be60ec2c220bfc15ae0b4c7f4d365197cb0b23b1abd2e21e12c5dfc",
+      "bytes": 752
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/myocardium-pbr.png",
+      "sha256": "751531e182af56ad203c7fa82c9b6aca9f5aa93f0c3044bf4066566199f03f75",
+      "bytes": 10335
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/myocardium-sss.json",
+      "sha256": "d4a16889cd14cb2710bbdd7539090417ac12ca452bbac9ce9e84d79407be6ae5",
+      "bytes": 793
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/myocardium-sss.png",
+      "sha256": "b60c8d2094dd0baa50ad4823b63178e12193d953b09921c8888e7a8baca94868",
+      "bytes": 9026
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/nerve-pbr.json",
+      "sha256": "479d8810f0322513570f42e5259c07714a86c471f8ec92ac64b01d87ec3c0aab",
+      "bytes": 751
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/nerve-pbr.png",
+      "sha256": "6c97f98dafd8d51eba4c4c3ac01f7d0b6c9ce7a7469f53b75df782e265c7c293",
+      "bytes": 10184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/nerve-sss.json",
+      "sha256": "c385122e1f18951e1fbf8cd2a9d736633f46c085ec2a54fcbae5baf4f08d1af0",
+      "bytes": 792
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/nerve-sss.png",
+      "sha256": "25a198aaa5c2f70784e14f028c702b477402fe281ce06063e44589c8e4e81b58",
+      "bytes": 8368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/parenchyma-pbr.json",
+      "sha256": "e585e9fff19207185b2ee83f437d2d4bc5de57694c7f5f06f1ab278a5fd47058",
+      "bytes": 736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/parenchyma-pbr.png",
+      "sha256": "31ed46ab43d77f0037e3e8d49852c9d333f4a815f51dd72d4fa8f363ff6f8112",
+      "bytes": 10838
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/parenchyma-sss.json",
+      "sha256": "a818b834287c3912d188799923439e65b6e537a74e1b7723ba98ca8e0c1fc639",
+      "bytes": 777
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/parenchyma-sss.png",
+      "sha256": "df089ff10d2ebab684206571e5398c99639b7bdb5dd36c12a080408038df3ad7",
+      "bytes": 9415
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/renal-pbr.json",
+      "sha256": "f60ec8930fdc36d8decd56f9778b170981ed3cb8418c2caf115b9f3562314a84",
+      "bytes": 740
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/renal-pbr.png",
+      "sha256": "6549e008afd50101fdd10a2ef3f8dd4c72122fdf9cac3483d25c53cd64624831",
+      "bytes": 10530
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/renal-sss.json",
+      "sha256": "dde4a2c700a5b94ce50c201728d02fdc991a448bc38a2b4e262990e4bd0c2d32",
+      "bytes": 781
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/renal-sss.png",
+      "sha256": "d430fa0c17d2692d8364aa8fb47dfab35aa400b0b0f8ec719650029fb6c61f67",
+      "bytes": 8899
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/skin-pbr.json",
+      "sha256": "ae67e709edd36486c029a0660d79f952a92f22a72f759cb2a697062c08aac5fb",
+      "bytes": 737
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/skin-pbr.png",
+      "sha256": "783ec5bf028ba9a60ee884720d2dca936adc525738299cae18669470024c5135",
+      "bytes": 10206
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/skin-sss.json",
+      "sha256": "1807c7c463bcedbf8f47936929510edbba31fdec8f0ab65b58e35bb0911e72e3",
+      "bytes": 778
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/skin-sss.png",
+      "sha256": "ac12375e7f87f918ac422b15fa050a86f957afbde76849c381efa5817e5dfa2f",
+      "bytes": 8401
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/trabecular-pbr.json",
+      "sha256": "3aba99961bafd69f91a68988fb4cc4c3bed9984d837e365da8dcea48fd73bfd2",
+      "bytes": 739
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/trabecular-pbr.png",
+      "sha256": "16aea3cc3f4b9ce85cafb83ef428d26a0b3f7af1ecbc38f9afaded675982a7d4",
+      "bytes": 9706
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/trabecular-sss.json",
+      "sha256": "d4ed107647741a599c1b30b271968c9233cf03fe76e375c510e17618ec8f972f",
+      "bytes": 780
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/optical-surface-preview/trabecular-sss.png",
+      "sha256": "cf0a1b7daa0e1021c168ab35ebeb35be8d5bcaa43f8fbbb143f7f9b1f8ac4e5b",
+      "bytes": 8145
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/preview/front-view-assumed.png",
+      "sha256": "e0730b16fb3ba9bb5e7fca6cc4e9da1ed44af8f67c97b5183ef6fd0236e81109",
+      "bytes": 299586
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/preview/review-receipt.json",
+      "sha256": "5c45e3f44d43edace1ba4f406386a752b926714d154833c2092c51b48d693729",
+      "bytes": 3900
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/preview/side-view-assumed.png",
+      "sha256": "ff555e549c2d5cabd3c9fbd32c5b5297b63a2d380b07b401dc593c82c8cb957c",
+      "bytes": 161139
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/preview/three-quarter-view-assumed.png",
+      "sha256": "06b3edaf267e1781b72c5a8fc22c4c9e7b8a2b7a3eb5f3cde2f065a195ee4618",
+      "bytes": 381259
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/registered-sources/arterial.10d",
+      "sha256": "04a74f96954b6711cad0820cfc206e70ed8a94bb1dee8b70d0f8a8e03f0f0e87",
+      "bytes": 256896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/registered-sources/arterial.sdfb",
+      "sha256": "ea918046e514de013f00d0291316fdca3e32dc58417788d74c533a796fd7024a",
+      "bytes": 223552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/registered-sources/biliary.10d",
+      "sha256": "b882d38697c966b023f5617a7d776de4c4f0a897fa2c003a3fea74feb8b1f342",
+      "bytes": 227840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/registered-sources/biliary.sdfb",
+      "sha256": "5fe627a97a5724efeffdb9f3a8f7502044f278cd51fcd6e27af94be6222d5d1b",
+      "bytes": 187840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/registered-sources/occupancy-sampling.10d",
+      "sha256": "536e9e17a8f9d371e0775e5054f1a40cc84b8645a3ea264956034b355af07eb5",
+      "bytes": 259520
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/registered-sources/whole.10d",
+      "sha256": "56026542259cbc3f67237a6c2f3df62ea1ab40c68d3e0f27950abf63d514f909",
+      "bytes": 833856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/sections/axial-elastic-arterial-endothelial-lumen.json",
+      "sha256": "050bc5be8b59888c35ac7501b93fc45c47ae88d5faed48bce2c41a49882397f4",
+      "bytes": 1460
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/sections/axial-olive-biliary-cropped-lumen.json",
+      "sha256": "59ae635ba654e9adf2bce4e5397aac39c69a8f73093e18916677db6776da6e07",
+      "bytes": 1454
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/authorship.n3",
+      "sha256": "5d3d99c69f1bbc8ea02aace4230cdffc12b2975928450640e7e4ed678d0d5f59",
+      "bytes": 987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/cut-proof.json",
+      "sha256": "ebd731d3dd5eccb25d8210794a56f9ace5982bd1d7abad1152acb6198fa705e5",
+      "bytes": 48774
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/element.n3",
+      "sha256": "266dcf87292e6fd771b4fe577602c97cd4918bba1e0e5658da8b6f7cfc3a5578",
+      "bytes": 848013
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/element.shacl.ttl",
+      "sha256": "a5366d8bad1b54eb7279a3b319faa09a3496bdb2a5469496b1b6d9559ddfb788",
+      "bytes": 1261
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/element.shex",
+      "sha256": "42d42fbb2e988dca3622d5be4f715a4838d3bd8a5e5b172c3ec6d22c02b9637b",
+      "bytes": 378
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/experimental-calibration.json",
+      "sha256": "b8aaf5d69cf827727b50a556b03781b278313a8bac6c1ba4815a51c956ca8edb",
+      "bytes": 96152
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/geometry-review.json",
+      "sha256": "c799349dd3ffbb79988b212b1ab39ebac585fe8aa266ed59f1733051432fce9a",
+      "bytes": 13177
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/manifest.q42.yaml",
+      "sha256": "56c726005ce1651ad9cf5f96f238b1f83530b00cf87bc8e92fce58092c13a4ef",
+      "bytes": 1038
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/material-physical-readback.json",
+      "sha256": "432e272097c826e6808ea91dc9871c0a364e4fec519c8e589f14807fd6318703",
+      "bytes": 173757
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/native-shapemap-controls.json",
+      "sha256": "961ca8124c253c3d5c1e5351dbdb534f75d41f223eccba307bfba118cd60bf38",
+      "bytes": 3921
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/partonomy-rules.n3",
+      "sha256": "a300df07feedd3ee98c1af8d5bf156ab453ba94fedc5e1033208ff516b69254b",
+      "bytes": 293
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/semantic-readback.json",
+      "sha256": "0fccc116d7739a6aa047d89df9a42d90d3c0006471ce4003db2bfda82087811d",
+      "bytes": 17500
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/rt-materials-multitissue-pbr-r4/canonical-calibrated/export/semantics/species.md",
+      "sha256": "1fa9eb98b7c53ba8c1bbce3db2d33e6922b6ec131a2af269506170f629f1e26d",
+      "bytes": 863
+    }
+  ]
+}
